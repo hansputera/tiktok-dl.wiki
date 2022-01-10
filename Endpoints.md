@@ -10,4 +10,4 @@ So, how much endpoint is available?
 - **Description:** Download tiktok video without watermark!
 - **Query:**
   1. `url:` TikTok Video URL. (eg. `https://www.tiktok.com/@vanessaangelnih/video/7006671762352016666`)
-  2. `type(optional):` Downloader source platform (tikmate, snaptik, ttdownloader, ttsave, dltik, savefrom, musicalydown, dddtik, firetik, savetik, lovetik, downtik, tikdown, tokup)
+  2. `type(optional):` Downloader source platform (snaptik, tikmate, musicalydown, ttdownloader, ttsave, dltik, savefrom, savetik, tikdown, downtik, lovetik, dddtik, tokup, ttdownloaderone)
